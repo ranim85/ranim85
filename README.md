@@ -50,6 +50,13 @@ U-Net, U-Net++ and SegFormer-B2 compared on Kvasir-SEG — **Dice 0.912, IoU 0.8
  
 ---
  
+### [EduQuest Island — 3D Educational Game with an Adaptive Learning Engine]([LIEN_DU_DEPOT](https://github.com/ranim85/EduQuest))
+> C# 14 · .NET 10 · ASP.NET Core · Blazor WebAssembly · EF Core · PostgreSQL · SignalR · Three.js · OpenTelemetry · xUnit · Stryker.NET · Docker
+
+Full-stack .NET game where children aged 6–10 explore a procedural 3D island and solve challenges in maths, reading, logic and science (French, English, Arabic with right-to-left). Underneath, a **learning engine** tracks **33 skills** with Elo-based mastery and Leitner spaced repetition, and adapts difficulty per subject; grading and rewards are server-side. An optional **LLM hint companion** sits behind a port, a safety policy and an offline fallback, so it can never block the game or reveal an answer. Clean Architecture in 6 projects with 11 ADRs, **181 automated tests** including executable architecture rules and mutation testing, OpenTelemetry with the Aspire dashboard, GDPR export and erasure. Parent, teacher and admin areas with JWT roles and live SignalR feeds. *Pair project.*
+ 
+---
+ 
 ### [Healthcare ML System — Diabetes Risk Prediction](https://github.com/ranim85/healthcare_project)
 > XGBoost · FastAPI · Streamlit · MLflow · SHAP · Docker · Optuna · Pytest
  
@@ -81,7 +88,7 @@ Full-stack platform coordinating elderly users, caregivers, and families. Four-r
 ##  Tech Stack
  
 **Languages**
-`Python` `Java` `JavaScript (ES6+)` `TypeScript` `C` `C++`
+`Python` `Java` `C#` `JavaScript (ES6+)` `TypeScript` `C` `C++`
  
 **AI & Deep Learning**
 `PyTorch` `GRU / LSTM / Attention` `Hugging Face (SegFormer)` `Scikit-learn` `imbalanced-learn` `SHAP` `XGBoost` `ONNX Runtime` `Gradio` `MLflow`
@@ -90,10 +97,10 @@ Full-stack platform coordinating elderly users, caregivers, and families. Four-r
 `Pandas` `NumPy` `SciPy` `Elasticsearch 8` `Kibana` `Streaming ETL` `Matplotlib` `Seaborn`
  
 **Backend & APIs**
-`FastAPI` `Spring Boot` `NestJS` `REST APIs` `Spring Security` `JWT`
+`FastAPI` `Spring Boot` `ASP.NET Core (.NET 10)` `NestJS` `REST APIs` `SignalR` `Spring Security` `JWT`
  
 **Frontend**
-`Angular 17/18` `React 18` `Next.js`
+`Angular 17/18` `React 18` `Next.js` `Blazor WebAssembly` `Three.js`
  
 **Architecture**
 `Microservices` `Clean Architecture` `DDD` `RabbitMQ` `BullMQ` `Eureka`
@@ -105,7 +112,7 @@ Full-stack platform coordinating elderly users, caregivers, and families. Four-r
 `PostgreSQL (pgvector)` `MySQL` `Oracle` `Redis`
  
 **DevOps & Tools**
-`Docker` `Docker Compose` `Git/GitHub` `GitHub Actions (CI/CD)` `pytest` `Ruff` `Linux` `Power BI`
+`Docker` `Docker Compose` `Git/GitHub` `GitHub Actions (CI/CD)` `pytest` `xUnit` `Stryker.NET` `OpenTelemetry` `Ruff` `Linux` `Power BI`
  
 ---
  
@@ -147,4 +154,3 @@ Built backend and frontend for an elderly assistance web platform in a professio
 *Building systems that work in the real world — not just on paper.*
  
 </div>
- 
