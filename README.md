@@ -50,7 +50,7 @@ U-Net, U-Net++ and SegFormer-B2 compared on Kvasir-SEG — **Dice 0.912, IoU 0.8
  
 ---
  
-### [EduQuest Island — 3D Educational Game with an Adaptive Learning Engine]([LIEN_DU_DEPOT](https://github.com/ranim85/EduQuest))
+### [EduQuest Island — 3D Educational Game with an Adaptive Learning Engine](https://github.com/ranim85/EduQuest)
 > C# 14 · .NET 10 · ASP.NET Core · Blazor WebAssembly · EF Core · PostgreSQL · SignalR · Three.js · OpenTelemetry · xUnit · Stryker.NET · Docker
 
 Full-stack .NET game where children aged 6–10 explore a procedural 3D island and solve challenges in maths, reading, logic and science (French, English, Arabic with right-to-left). Underneath, a **learning engine** tracks **33 skills** with Elo-based mastery and Leitner spaced repetition, and adapts difficulty per subject; grading and rewards are server-side. An optional **LLM hint companion** sits behind a port, a safety policy and an offline fallback, so it can never block the game or reveal an answer. Clean Architecture in 6 projects with 11 ADRs, **181 automated tests** including executable architecture rules and mutation testing, OpenTelemetry with the Aspire dashboard, GDPR export and erasure. Parent, teacher and admin areas with JWT roles and live SignalR feeds. *Pair project.*
